@@ -1,4 +1,4 @@
-<h1 align="center">Hey! I'm Alivia Hossain 👋</h1>
+<h1 align="center">Hey! I'm Alivia Hossain 👩‍💻</h1>
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
@@ -19,7 +19,7 @@ I'm an **AI & Data Science Engineering Student** from Indore / Kolkata, India.
 
 ---
 
-### 🛠 Languages & Tools
+###  Languages & Tools
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue"/>
@@ -84,7 +84,7 @@ Full statistics at: https://gitscore.live/aliviahossain
 <!-- Option B: Fallback — works without any Action setup, delete Option A if using this -->
 <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=aliviahossain&theme=radical&hide_border=true" /> -->
 
-<p align="center"><i>Tracking my coding journey 🐍</i></p>
+<p align="center"><i>Tracking my coding journey </i></p>
 
 ---
 
