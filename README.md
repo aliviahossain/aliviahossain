@@ -9,26 +9,13 @@
 <br/>
 
 
-### 👩‍💻 About Me
+###  About Me
 
 I'm an **AI & Data Science Engineering Student** from Indore / Kolkata, India.
 
-- 🔭 Open source contributor & project admin/mentor at **SSoC**, **GSSoC**, **Hacktoberfest**, and **SWoC**
-- 💬 How to reach me: [aliviahossainofficial@gmail.com](mailto:aliviahossainofficial@gmail.com)
-- 🤝 Connect on [LinkedIn](https://www.linkedin.com/in/alivia-hossain-513a3a365/)
-
----
-### 🌐 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/alivia-hossain-513a3a365/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/aliviahossain">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
-</p>
+-  Open source contributor & project admin/mentor at **SSoC**, **GSSoC**, **Hacktoberfest**, and **SWoC**
+-  How to reach me: [aliviahossainofficial@gmail.com](mailto:aliviahossainofficial@gmail.com)
+-  Connect on [LinkedIn](https://www.linkedin.com/in/alivia-hossain-513a3a365/)
 
 ---
 
@@ -49,36 +36,33 @@ I'm an **AI & Data Science Engineering Student** from Indore / Kolkata, India.
 
 ---
 
-### 🏅 Holopin Badges
+###  Holopin Badges
 
 [![An image of @aliviahossain's Holopin badges](https://holopin.me/aliviahossain)](https://holopin.io/@aliviahossain)
 
 ---
 
-### 🔥 My Stats
+###  My Stats
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/aliviahossain">
-        <img height="200px" src="https://github-readme-stats-eight-theta.vercel.app/api?username=aliviahossain&show_icons=true&theme=radical&count_private=true" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/aliviahossain">
-        <img height="200px" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=aliviahossain&layout=compact&theme=radical" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+<a href="https://gitscore.live/aliviahossain">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/aliviahossain?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/aliviahossain?style=card" alt="GitScore for aliviahossain" />
+  </picture>
+</a>
+</div>
+
 
 <div align="center">
   <img src="https://readme-summary-cards.vercel.app/api/cards/profile-details?username=aliviahossain&theme=radical">
 </div>
 
+Full statistics at: https://gitscore.live/aliviahossain
+
 ---
 
-### 🎧 Listening To
+###  Listening To
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
@@ -88,7 +72,7 @@ I'm an **AI & Data Science Engineering Student** from Indore / Kolkata, India.
 
 ---
 
-### 🐍 Contribution Snake
+###  Contribution Snake
 
 <!-- Option A: If you have the GitHub Action set up (recommended) -->
 <picture>
